@@ -1,0 +1,6 @@
+pandas==2.3.3
+matplotlib==3.10.6
+numpy==2.3.3
+geopy>=2.4.0
+folium>=0.14.0
+tkinterweb>=0.3.0

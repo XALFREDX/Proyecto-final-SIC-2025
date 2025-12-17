@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_2367bb2b62b7abdb6069c87f065c781d {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_2367bb2b62b7abdb6069c87f065c781d" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_2367bb2b62b7abdb6069c87f065c781d = L.map(
+                "map_2367bb2b62b7abdb6069c87f065c781d",
+                {
+                    center: [9.010774739999999, -79.51563144],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 12,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_8e09544d15684b1ef1baafedd92680af = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_8e09544d15684b1ef1baafedd92680af.addTo(map_2367bb2b62b7abdb6069c87f065c781d);
+        
+    
+            var marker_a48a5bbb50df1ed12a101c18e6d3e5b0 = L.marker(
+                [9.0386785, -79.4930031],
+                {
+}
+            ).addTo(map_2367bb2b62b7abdb6069c87f065c781d);
+        
+    
+        var popup_7fc2fdf75a3f395f52067e54a59f45f3 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4334f727da99e92354255328b4d29dad = $(`<div id="html_4334f727da99e92354255328b4d29dad" style="width: 100.0%; height: 100.0%;">FarmaNet</div>`)[0];
+                popup_7fc2fdf75a3f395f52067e54a59f45f3.setContent(html_4334f727da99e92354255328b4d29dad);
+            
+        
+
+        marker_a48a5bbb50df1ed12a101c18e6d3e5b0.bindPopup(popup_7fc2fdf75a3f395f52067e54a59f45f3)
+        ;
+
+        
+    
+    
+            var marker_ea58377bbd4ee4ab671ca3f8421e8119 = L.marker(
+                [9.0381918, -79.4824545],
+                {
+}
+            ).addTo(map_2367bb2b62b7abdb6069c87f065c781d);
+        
+    
+        var popup_24ae534eb0d64025e235d4d69330f11a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a269de920803cb2eab9b3c5a33a4767f = $(`<div id="html_a269de920803cb2eab9b3c5a33a4767f" style="width: 100.0%; height: 100.0%;">Farmacia Metro</div>`)[0];
+                popup_24ae534eb0d64025e235d4d69330f11a.setContent(html_a269de920803cb2eab9b3c5a33a4767f);
+            
+        
+
+        marker_ea58377bbd4ee4ab671ca3f8421e8119.bindPopup(popup_24ae534eb0d64025e235d4d69330f11a)
+        ;
+
+        
+    
+    
+            var marker_6646a7e6ece327f493e8a93674c4925a = L.marker(
+                [9.0352595, -79.524785],
+                {
+}
+            ).addTo(map_2367bb2b62b7abdb6069c87f065c781d);
+        
+    
+        var popup_4bcc0a9beb84f21f3d98deff88cd5ace = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c1f6be527465eb2fa23a611c4693cad4 = $(`<div id="html_c1f6be527465eb2fa23a611c4693cad4" style="width: 100.0%; height: 100.0%;">Farmacia El Rey</div>`)[0];
+                popup_4bcc0a9beb84f21f3d98deff88cd5ace.setContent(html_c1f6be527465eb2fa23a611c4693cad4);
+            
+        
+
+        marker_6646a7e6ece327f493e8a93674c4925a.bindPopup(popup_4bcc0a9beb84f21f3d98deff88cd5ace)
+        ;
+
+        
+    
+    
+            var marker_626f6cef93fc248f9218e0e4d0aa37c0 = L.marker(
+                [8.9758583, -79.5380241],
+                {
+}
+            ).addTo(map_2367bb2b62b7abdb6069c87f065c781d);
+        
+    
+        var popup_c30d53364151c19a662e5f09c7adce16 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6f6c8ac8d35a4b1babb840f5e5050206 = $(`<div id="html_6f6c8ac8d35a4b1babb840f5e5050206" style="width: 100.0%; height: 100.0%;">Farmacia Santa Fe</div>`)[0];
+                popup_c30d53364151c19a662e5f09c7adce16.setContent(html_6f6c8ac8d35a4b1babb840f5e5050206);
+            
+        
+
+        marker_626f6cef93fc248f9218e0e4d0aa37c0.bindPopup(popup_c30d53364151c19a662e5f09c7adce16)
+        ;
+
+        
+    
+    
+            var marker_066ee63dccef0256f06673c3c8e8deb0 = L.marker(
+                [8.9658856, -79.5398905],
+                {
+}
+            ).addTo(map_2367bb2b62b7abdb6069c87f065c781d);
+        
+    
+        var popup_280394ae0c955b044c18f76deb39a4fb = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_69c7c60f2e0bf281d37d761de89b50e9 = $(`<div id="html_69c7c60f2e0bf281d37d761de89b50e9" style="width: 100.0%; height: 100.0%;">Farmacia Arrocha</div>`)[0];
+                popup_280394ae0c955b044c18f76deb39a4fb.setContent(html_69c7c60f2e0bf281d37d761de89b50e9);
+            
+        
+
+        marker_066ee63dccef0256f06673c3c8e8deb0.bindPopup(popup_280394ae0c955b044c18f76deb39a4fb)
+        ;
+
+        
+    
+</script>
+</html>

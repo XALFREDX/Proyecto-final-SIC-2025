@@ -1,0 +1,5 @@
+Expected fields per row: 8
+Total lines: 523
+Malformed lines: 0
+
+First malformed samples (line_no | fields | content):
